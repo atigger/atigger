@@ -27,6 +27,8 @@ jobs:
         uses: crazy-max/ghaction-github-pages@v2.6.0
         with:
           target_branch: output
+          author: atigger <61350318+atigger@users.noreply.github.com>
+          committer: atigger <61350318+atigger@users.noreply.github.com>
           build_dir: assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -12,7 +12,7 @@
 
 #### 💞️ I'm an Development engineer.
 
-#### 📫 Contact me **61350318+atigger@users.noreply.github.com**.
+#### 📫 Contact me through [GitHub Issues](https://github.com/atigger/atigger/issues).
 
 ### 🔧技能点
 [![C#](https://img.shields.io/badge/-C%23-00599C?style=flat&logo=cSharp&logoColor=white)](#)
@@ -45,3 +45,11 @@
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=atigger&theme=github-light">
   <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://https://github-readme-activity-graph.vercel.app/graph?username=atigger&theme=github-light">
 </picture>
+
+
+<details>
+<summary>联系与隐私提示</summary>
+
+请通过本仓库 GitHub Issues 反馈可公开的问题，不要在公开内容中上传真实邮箱、手机号、密码或密钥。本主页引用第三方统计图片与动态内容；访问处理取决于 GitHub 图片代理、浏览器及相应服务，不保证完全匿名。
+
+</details>
